@@ -1,0 +1,192 @@
+[
+  {
+    "id": "pmss-scholarship",
+    "title": "Prime Minister's Scholarship Scheme (PMSS)",
+    "category": "Education",
+    "beneficiaries": ["Student", "Ex-Serviceman", "Veer Nari"],
+    "benefitSummary": "₹2,500/month for boys and ₹3,000/month for girls pursuing professional degree courses (B.Tech, MBBS, BBA, BCA, etc.).",
+    "eligibility": "Dependent wards and widows of Ex-Servicemen (PBOR/JCOs) and Coast Guard personnel who have secured at least 60% marks in 10+2 / Diploma / Graduation.",
+    "documents": [
+      "Ex-Serviceman / Veer Nari Identity Card issued by ZSB",
+      "Discharge Book / PPO (Pension Payment Order)",
+      "10+2 / Diploma / Graduation Marksheet (min 60%)",
+      "Bonafide Student Certificate from College/University",
+      "Aadhaar Card & Bank Passbook (seeded with Aadhaar)",
+      "Part II Order / DO II showing child's date of birth"
+    ],
+    "steps": [
+      "Register on the Kendriya Sainik Board (KSB) portal at ksb.gov.in.",
+      "Fill out the PMSS online application form with academic and bank details.",
+      "Upload self-attested scanned copies of all required documents.",
+      "Submit the application and download the acknowledgement slip.",
+      "Track verification status through your Zila Sainik Board (ZSB) and KSB dashboard."
+    ],
+    "portalUrl": "https://ksb.gov.in",
+    "portalName": "Kendriya Sainik Board (KSB)"
+  },
+  {
+    "id": "echs-smart-card",
+    "title": "ECHS Dependent Smart Card",
+    "category": "Healthcare",
+    "beneficiaries": ["Ex-Serviceman", "Veer Nari", "Serving Family", "Student"],
+    "benefitSummary": "Cashless medicare at ECHS Polyclinics and empanelled private/service hospitals across India for ESM and eligible dependents.",
+    "eligibility": "Ex-Servicemen drawing pension, Veer Naris, and their eligible dependents (spouse, unmarried/unemployed sons up to 25 years, unmarried daughters, dependent parents).",
+    "documents": [
+      "PPO (Pension Payment Order) copy",
+      "Discharge Book / Service Record",
+      "PAN Card & Aadhaar Card of ESM and dependents",
+      "Passport-size photographs (white background)",
+      "Birth Certificate / Part II Order for newborn or dependent children",
+      "Bank details for one-time ECHS contribution (if applicable)"
+    ],
+    "steps": [
+      "Visit the official ECHS portal at echs.gov.in and select 'Online Smart Card Application'.",
+      "Register using your Service Number and mobile number.",
+      "Fill in primary beneficiary and dependent details, and upload photos/documents.",
+      "Pay the applicable ECHS contribution online (if not already paid at retirement).",
+      "Book an appointment at your parent ECHS Polyclinic for biometric verification and card collection."
+    ],
+    "portalUrl": "https://echs.gov.in",
+    "portalName": "ECHS Official Portal"
+  },
+  {
+    "id": "sparsh-family-pension",
+    "title": "SPARSH Family Pension & Digital Life Certificate",
+    "category": "Financial & Pension",
+    "beneficiaries": ["Ex-Serviceman", "Veer Nari"],
+    "benefitSummary": "Direct, transparent monthly pension disbursement and online grievance/corrigendum PPO management via Defence Accounts.",
+    "eligibility": "All Armed Forces pensioners and family pensioners (Veer Naris / NOK) migrated to or enrolled in the SPARSH system.",
+    "documents": [
+      "SPARSH PPO Number / Legacy PPO Number",
+      "Aadhaar Card & PAN Card",
+      "Bank Account Passbook (linked with SPARSH)",
+      "Death Certificate of ESM (for family pension claim)",
+      "Jeevan Pramaan / Digital Life Certificate (annual)"
+    ],
+    "steps": [
+      "Log in to sparsh.defencepension.gov.in using your SPARSH credentials.",
+      "Verify your profile, bank details, and family details under 'My Profile'.",
+      "Submit your annual Life Certificate via Jeevan Pramaan app or nearest CSC/SPARSH Service Centre.",
+      "For family pension initiation, report the demise at your ZSB/Record Office or via SPARSH portal.",
+      "Track pension slips, Form 16, and grievance tickets directly in the SPARSH dashboard."
+    ],
+    "portalUrl": "https://sparsh.defencepension.gov.in",
+    "portalName": "SPARSH Defence Pension"
+  },
+  {
+    "id": "ksb-penury-grant",
+    "title": "KSB Penury Grant (Old Age Financial Assistance)",
+    "category": "Financial & Pension",
+    "beneficiaries": ["Ex-Serviceman", "Veer Nari"],
+    "benefitSummary": "₹4,000/month financial assistance for aged, non-pensioner Ex-Servicemen and their widows in financial distress.",
+    "eligibility": "Non-pensioner ESM (Havildar rank and below) or their widows aged 65 years and above, with no regular source of income.",
+    "documents": [
+      "Discharge Book / Service Certificate",
+      "ESM / Widow Identity Card from ZSB",
+      "Age Proof (Aadhaar / Birth Certificate / Discharge Book)",
+      "Income Certificate / Non-Pensioner Affidavit",
+      "Bank Passbook copy (Aadhaar-seeded)"
+    ],
+    "steps": [
+      "Register on ksb.gov.in and navigate to 'Welfare Schemes -> Penury Grant'.",
+      "Complete the online application form and upload scanned documents.",
+      "Submit the physical/online file for verification by your local Zila Sainik Board (ZSB).",
+      "Once recommended by ZSB and RSB, KSB disburses the grant directly to your bank account."
+    ],
+    "portalUrl": "https://ksb.gov.in",
+    "portalName": "Kendriya Sainik Board (KSB)"
+  },
+  {
+    "id": "daughters-marriage-grant",
+    "title": "KSB Daughter's Marriage Grant",
+    "category": "Financial & Pension",
+    "beneficiaries": ["Ex-Serviceman", "Veer Nari"],
+    "benefitSummary": "One-time financial grant of ₹50,000 per daughter (up to 2 daughters) for marriage expenses.",
+    "eligibility": "Ex-Servicemen (Havildar rank and below) and Veer Naris / widows. Application must be submitted within 180 days of the marriage.",
+    "documents": [
+      "ESM / Widow Identity Card",
+      "Discharge Book & PPO",
+      "Marriage Certificate issued by Registrar / Gram Panchayat",
+      "Wedding Invitation Card",
+      "Part II Order / Birth Certificate proving daughter's relationship",
+      "Bank Passbook copy"
+    ],
+    "steps": [
+      "Log in to ksb.gov.in within 180 days of the daughter's marriage.",
+      "Select 'Daughter's Marriage Grant' under the Financial Assistance section.",
+      "Upload the marriage certificate, invitation card, and ESM documents.",
+      "Get the application verified by your Zila Sainik Board (ZSB)."
+    ],
+    "portalUrl": "https://ksb.gov.in",
+    "portalName": "Kendriya Sainik Board (KSB)"
+  },
+  {
+    "id": "awwa-nwwa-afwwa-education",
+    "title": "AWWA / NWWA / AFWWA Educational Support",
+    "category": "Education",
+    "beneficiaries": ["Serving Family", "Veer Nari", "Student"],
+    "benefitSummary": "Merit scholarships, special-needs child support, and vocational/higher education grants for families of Army, Navy, and Air Force personnel.",
+    "eligibility": "Children and spouses of serving personnel, Veer Naris, and disabled soldiers across Army (AWWA), Navy (NWWA), and Air Force (AFWWA).",
+    "documents": [
+      "Serving / Dependent Identity Card or Veer Nari Card",
+      "Previous year Academic Marksheet",
+      "Fee Receipt & Bonafide Certificate from School/College",
+      "Bank Account details",
+      "Recommendation from Unit / Station HQ / ZSB"
+    ],
+    "steps": [
+      "Contact your Unit/Station Family Welfare Centre (AWWA/NWWA/AFWWA) or check the respective service welfare portal.",
+      "Collect or download the relevant educational scholarship form.",
+      "Attach academic marksheets, fee receipts, and dependent ID proof.",
+      "Submit through the Unit/Station HQ welfare cell before the annual deadline."
+    ],
+    "portalUrl": "https://desw.gov.in",
+    "portalName": "Dept. of Ex-Servicemen Welfare (DESW)"
+  },
+  {
+    "id": "esm-identity-card",
+    "title": "Ex-Serviceman (ESM) Identity Card",
+    "category": "Documentation",
+    "beneficiaries": ["Ex-Serviceman", "Veer Nari"],
+    "benefitSummary": "Official identity card issued by Zila Sainik Board (ZSB), mandatory for availing state/central ESM welfare schemes, CSD, and ECHS.",
+    "eligibility": "All retired Armed Forces personnel (Army, Navy, Air Force) and widows/Veer Naris residing in the district.",
+    "documents": [
+      "Original Discharge Book",
+      "PPO (Pension Payment Order)",
+      "Aadhaar Card & Address Proof",
+      "Passport-size photographs in civil dress",
+      "Death Certificate & NOK proof (for Veer Nari / Widow card)"
+    ],
+    "steps": [
+      "Visit your local Zila Sainik Board (ZSB) or apply online via ksb.gov.in / state Sainik Welfare portal.",
+      "Submit the ESM Registration & Identity Card application form.",
+      "Present original Discharge Book and PPO for physical verification at ZSB.",
+      "Collect your laminated/smart ESM Identity Card from the ZSB office."
+    ],
+    "portalUrl": "https://ksb.gov.in",
+    "portalName": "Kendriya Sainik Board (KSB)"
+  },
+  {
+    "id": "affdf-medical-reimbursement",
+    "title": "AFFDF Medical Reimbursement (Serious Diseases)",
+    "category": "Healthcare",
+    "beneficiaries": ["Ex-Serviceman", "Veer Nari"],
+    "benefitSummary": "Financial assistance up to ₹1,25,000/year for non-ECHS ESM/widows undergoing treatment for serious diseases (Cancer, Dialysis, Heart Surgery, etc.).",
+    "eligibility": "Non-pensioner ESM (up to Havildar rank) and their widows who are NOT covered under ECHS or any other medical scheme.",
+    "documents": [
+      "ESM / Widow Identity Card & Discharge Book",
+      "Hospital Discharge Summary & Original Medical Bills",
+      "Doctor's Prescription & Estimate/Certificate of Serious Disease",
+      "Non-ECHS Membership Affidavit",
+      "Bank Passbook copy"
+    ],
+    "steps": [
+      "Apply online at ksb.gov.in under 'Medical Treatment Grant (AFFDF)'.",
+      "Upload original hospital bills, discharge summary, and doctor's certificate.",
+      "Submit hard copies to your Zila Sainik Board (ZSB) for countersignature.",
+      "Track reimbursement status on the KSB portal."
+    ],
+    "portalUrl": "https://ksb.gov.in",
+    "portalName": "Kendriya Sainik Board (KSB)"
+  }
+]
